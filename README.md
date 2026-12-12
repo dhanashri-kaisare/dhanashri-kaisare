@@ -65,15 +65,7 @@
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=dhanashri-kaisare&show_icons=true&theme=tokyonight&hide_border=true" alt="Dhanashri's GitHub Stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dhanashri-kaisare&layout=compact&theme=tokyonight&hide_border=true" alt="Most Used Languages" />
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=dhanashri-kaisare&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=dhanashri-kaisare&show_icons=true&theme=tokyonight&hide_border=true&hide=stars,prs,issues,contribs" alt="Dhanashri's GitHub Stats" />
 </p>
 
 ---
